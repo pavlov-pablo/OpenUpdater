@@ -25,6 +25,9 @@ people add recipes, so OpenUpdater can keep up with apps that have no built-in u
   all at once.
 - 🧩 **Works with many sources** — GitHub Releases, Sparkle appcasts (auto-detected), and direct
   HTTP/JSON/XML/YAML version feeds.
+- 🍺 **Homebrew catalogue fallback** — apps with no recipe are matched against Homebrew's public
+  cask catalogue, so thousands more apps get update checks. Homebrew doesn't need to be installed,
+  and it can be turned off in Preferences → Updating.
 - 🌐 **Always-fresh recipes** — new and updated recipes are fetched automatically from GitHub, so
   coverage grows without waiting for a full app update.
 - 🪶 **Lives in your menubar** — a quick popover for a glance, plus a full window for the details.

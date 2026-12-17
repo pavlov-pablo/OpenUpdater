@@ -16,6 +16,7 @@ enum UpdateSource: String, Codable {
   case sparkle
   case http
   case appStore
+  case homebrew
   case unknown
 
   /// Short human label for the check log.
@@ -25,6 +26,7 @@ enum UpdateSource: String, Codable {
     case .sparkle: return "Sparkle feed"
     case .http: return "HTTP feed"
     case .appStore: return "Mac App Store"
+    case .homebrew: return "Homebrew catalogue"
     case .unknown: return "Unknown source"
     }
   }
@@ -305,6 +307,17 @@ final class UpdateManager: ObservableObject {
   private static let confirmQuitKey = "confirmQuitRunningApps"
   private static let checkOnLaunchKey = "checkForUpdatesOnLaunch"
   private static let autoUpdateRecipesKey = "autoUpdateRecipes"
+  static let useHomebrewFallbackKey = "useHomebrewFallback"
+
+  /// Whether apps with no recipe, Sparkle feed or App Store receipt are looked up in
+  /// Homebrew's public cask catalogue (default on). Mirrored by a toggle in Updating
+  /// settings.
+  static var useHomebrewFallback: Bool {
+    UserDefaults.standard.object(forKey: useHomebrewFallbackKey) as? Bool ?? true
+  }
+
+  /// Homebrew's cask catalogue, loaded before each check when the fallback is on.
+  private var homebrewIndex: HomebrewCaskSource.Index?
 
   /// Whether to sync community recipes from GitHub before checks (default on).
   /// Mirrored by a toggle in General settings.
@@ -567,6 +580,7 @@ final class UpdateManager: ObservableObject {
     defer { checkStatusDetail = nil }
     // Pull the latest community recipes first (best-effort) so this check uses them.
     await syncRemoteRecipes()
+    await loadHomebrewIndex()
 
     // Walk a snapshot of ids, not indices: the installed-apps watcher can add or
     // remove apps while a lookup is awaiting the network.
@@ -601,9 +615,36 @@ final class UpdateManager: ObservableObject {
   }
 
   /// Whether we have any way to check this app: a bundled recipe, a Sparkle feed,
-  /// or an App Store receipt.
+  /// an App Store receipt, or a matching Homebrew cask.
   private func isCheckable(_ app: AppInfo) -> Bool {
     recipes[app.id] != nil || app.feedURL != nil || app.isAppStoreApp
+      || homebrewMatch(for: app) != nil
+  }
+
+  /// The Homebrew cask that tracks this app, when the fallback is on and the catalogue
+  /// has an unambiguous match. Only consulted after recipes, Sparkle and the App Store.
+  private func homebrewMatch(for app: AppInfo) -> HomebrewCaskSource.Entry? {
+    guard Self.useHomebrewFallback, let homebrewIndex else { return nil }
+    return homebrewIndex.match(bundleID: app.id, appFileName: app.url.lastPathComponent)
+  }
+
+  /// Load Homebrew's cask catalogue (cached on disk for a few hours). Best-effort: on
+  /// failure the previous catalogue, if any, stays in use and the check carries on.
+  /// `onlyIfMissing` skips the work when a catalogue is already loaded (single-app
+  /// re-scans).
+  func loadHomebrewIndex(onlyIfMissing: Bool = false) async {
+    guard Self.useHomebrewFallback else {
+      homebrewIndex = nil
+      return
+    }
+    if onlyIfMissing, homebrewIndex != nil { return }
+    checkStatusDetail = "Loading the Homebrew catalogue…"
+    do {
+      homebrewIndex = try await HomebrewCaskSource.loadIndex()
+    } catch {
+      Self.log.error(
+        "Homebrew catalogue unavailable: \(String(describing: error), privacy: .public)")
+    }
   }
 
   /// How many installed apps a check resolves through GitHub's API. Each one costs a
@@ -625,6 +666,7 @@ final class UpdateManager: ObservableObject {
       }
     }
     if app.feedURL != nil { return .sparkle }
+    if homebrewMatch(for: app) != nil { return .homebrew }
     return .appStore
   }
 
@@ -633,6 +675,7 @@ final class UpdateManager: ObservableObject {
   private func resolveLatest(for id: String) async -> Error? {
     guard let app = apps.first(where: { $0.id == id }), isCheckable(app) else { return nil }
     let recipe = effectiveRecipe(for: app)
+    var homebrewHomepage: URL?
 
     do {
       let result: ReleaseResult
@@ -662,6 +705,10 @@ final class UpdateManager: ObservableObject {
       } else if let feedURL = app.feedURL {
         result = try await SparkleSource.latest(feedURL: feedURL)
         source = .sparkle
+      } else if let cask = homebrewMatch(for: app) {
+        result = HomebrewCaskSource.release(for: cask)
+        source = .homebrew
+        homebrewHomepage = cask.homepage
       } else {
         result = try await AppStoreSource.latest(bundleID: app.id)
         source = .appStore
@@ -678,7 +725,11 @@ final class UpdateManager: ObservableObject {
       // Freshly re-checked, so drop any "updated this session" suppression — the
       // normal version comparison now decides whether it's shown.
       updatedThisSession.remove(apps[index].id)
-      if let homepage = recipe?.homepage { apps[index].homepageURL = URL(string: homepage) }
+      if let homepage = recipe?.homepage {
+        apps[index].homepageURL = URL(string: homepage)
+      } else if let homebrewHomepage {
+        apps[index].homepageURL = homebrewHomepage
+      }
       if let changelogURL = result.changelogURL {
         apps[index].changelogURL = changelogURL
       } else if let recipe, let template = recipe.changelogTemplate {
@@ -713,6 +764,7 @@ final class UpdateManager: ObservableObject {
     rescanningIDs.insert(app.id)
     defer { rescanningIDs.remove(app.id) }
     await syncRemoteRecipes(notSyncedWithin: Self.rescanRecipeSyncInterval)
+    await loadHomebrewIndex(onlyIfMissing: true)
     // The sync's status line belongs to a check; drop it unless one is running and owns it.
     if !isChecking { checkStatusDetail = nil }
     refreshInstalledVersion(id: app.id)

@@ -377,6 +377,9 @@ struct UpdatingSettingsView: View {
   /// Sync the crowdsourced recipe set from GitHub before checks (default on). Read by
   /// `UpdateManager`.
   @AppStorage("autoUpdateRecipes") private var autoUpdateRecipes = true
+  /// Look up apps with no other update source in Homebrew's cask catalogue (default
+  /// on). Read by `UpdateManager`.
+  @AppStorage(UpdateManager.useHomebrewFallbackKey) private var useHomebrewFallback = true
   @State private var isResettingRecipes = false
   @State private var token: String
   @State private var hasStoredToken: Bool
@@ -442,6 +445,15 @@ struct UpdatingSettingsView: View {
             "Before each check, \(AppBranding.title) downloads the latest crowdsourced recipes "
               + "from GitHub, so it can update more apps without waiting for a new "
               + "\(AppBranding.title) release."
+          )
+        }
+        CaptionedField {
+          Toggle("Use the Homebrew catalogue for other apps", isOn: $useHomebrewFallback)
+        } caption: {
+          Text(
+            "Apps with no recipe, Sparkle feed or App Store listing are looked up in "
+              + "Homebrew's public catalogue of Mac apps. Homebrew doesn't need to be "
+              + "installed. Takes effect at the next check."
           )
         }
         CaptionedField {
