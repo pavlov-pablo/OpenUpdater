@@ -1,0 +1,2576 @@
+[
+ {
+  "token": "firefox",
+  "full_token": "firefox",
+  "old_tokens": [],
+  "tap": "homebrew/cask",
+  "name": [
+   "Mozilla Firefox"
+  ],
+  "desc": "Web browser",
+  "homepage": "https://www.mozilla.org/firefox/",
+  "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-US/Firefox%20162.0.1.dmg",
+  "url_specs": {},
+  "version": "162.0.1",
+  "autobump": true,
+  "no_autobump_message": null,
+  "skip_livecheck": false,
+  "installed": null,
+  "installed_time": null,
+  "bundle_version": "16226.12.2",
+  "bundle_short_version": "162.0",
+  "pinned": false,
+  "pinned_version": null,
+  "outdated": false,
+  "sha256": "f992f44077efb801d011b7930d8767683281653d1b7ca8c17c0e8251c2b65835",
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "quit": "org.mozilla.firefox"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Firefox.app"
+    ],
+    "target": "/Applications/Firefox.app"
+   },
+   {
+    "command_wrapper": [
+     "firefox",
+     {
+      "executable": "$APPDIR/Firefox.app/Contents/MacOS/firefox"
+     }
+    ],
+    "target": "$HOMEBREW_PREFIX/bin/firefox"
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "/Library/Logs/DiagnosticReports/firefox_*",
+       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/org.mozilla.firefox.sfl*",
+       "~/Library/Application Support/CrashReporter/firefox_*",
+       "~/Library/Application Support/Firefox",
+       "~/Library/Caches/Firefox",
+       "~/Library/Caches/Mozilla/updates/Applications/Firefox",
+       "~/Library/Caches/org.mozilla.crashreporter",
+       "~/Library/Caches/org.mozilla.firefox",
+       "~/Library/Preferences/org.mozilla.crashreporter.plist",
+       "~/Library/Preferences/org.mozilla.firefox.plist",
+       "~/Library/Saved Application State/org.mozilla.firefox.savedState",
+       "~/Library/WebKit/org.mozilla.firefox"
+      ],
+      "rmdir": [
+       "~/Library/Application Support/Mozilla",
+       "~/Library/Caches/Mozilla",
+       "~/Library/Caches/Mozilla/updates",
+       "~/Library/Caches/Mozilla/updates/Applications"
+      ]
+     }
+    ]
+   }
+  ],
+  "caveats": null,
+  "caveats_rosetta": null,
+  "depends_on": {
+   "macos": {}
+  },
+  "conflicts_with": {
+   "cask": [
+    "firefox@beta",
+    "firefox@esr"
+   ]
+  },
+  "container": null,
+  "rename": [],
+  "auto_updates": true,
+  "deprecated": false,
+  "deprecation_date": null,
+  "deprecation_reason": null,
+  "deprecation_replacement_formula": null,
+  "deprecation_replacement_cask": null,
+  "deprecate_args": null,
+  "disabled": false,
+  "disable_date": null,
+  "disable_reason": null,
+  "disable_replacement_formula": null,
+  "disable_replacement_cask": null,
+  "disable_args": null,
+  "tap_git_head": "6160b347e611ca457a53ab1d68c5fa3e36de00a5",
+  "languages": [
+   "ach",
+   "af",
+   "an",
+   "ar",
+   "ast",
+   "az",
+   "be",
+   "bg",
+   "bn",
+   "br",
+   "bs",
+   "ca",
+   "cak",
+   "cs",
+   "cy",
+   "da",
+   "de",
+   "dsb",
+   "el",
+   "en-CA",
+   "en-GB",
+   "en",
+   "eo",
+   "es-AR",
+   "es-CL",
+   "es-ES",
+   "es-MX",
+   "et",
+   "eu",
+   "fa",
+   "ff",
+   "fi",
+   "fr",
+   "fur",
+   "fy",
+   "ga",
+   "gd",
+   "gl",
+   "gn",
+   "gu",
+   "he",
+   "hi",
+   "hr",
+   "hsb",
+   "hu",
+   "hy",
+   "ia",
+   "id",
+   "in",
+   "is",
+   "it",
+   "ja",
+   "ka",
+   "kab",
+   "kk",
+   "km",
+   "kn",
+   "ko",
+   "lij",
+   "lt",
+   "lv",
+   "mk",
+   "mr",
+   "ms",
+   "my",
+   "nb",
+   "ne",
+   "nl",
+   "nn",
+   "oc",
+   "pa-IN",
+   "pl",
+   "pt-BR",
+   "pt",
+   "rm",
+   "ro",
+   "ru",
+   "sat",
+   "sc",
+   "sco",
+   "si",
+   "sk",
+   "skr",
+   "sl",
+   "son",
+   "sq",
+   "sr",
+   "sv",
+   "szl",
+   "ta",
+   "te",
+   "tg",
+   "th",
+   "tl",
+   "tr",
+   "trs",
+   "uk",
+   "ur",
+   "uz",
+   "vi",
+   "xh",
+   "zh-TW",
+   "zh"
+  ],
+  "ruby_source_path": "Casks/f/firefox.rb",
+  "ruby_source_checksum": {
+   "sha256": "e45090ce0af6d3a0bda4ce7b4dab046e180093fe07105b55b410a350303a16db"
+  },
+  "language_variations": [
+   {
+    "languages": [
+     "ach"
+    ],
+    "default": false,
+    "value": "ach",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ach/Firefox%20162.0.1.dmg",
+    "sha256": "872e24e3142403db8aa2bd6c2dd0dfa21ed0eec4c2fef052a989bcbf2450c143"
+   },
+   {
+    "languages": [
+     "af"
+    ],
+    "default": false,
+    "value": "af",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/af/Firefox%20162.0.1.dmg",
+    "sha256": "68cdc2261bbae85eec49c3e56c5d538ab008eb205c299804bcf9c2d4d9f78e2c"
+   },
+   {
+    "languages": [
+     "an"
+    ],
+    "default": false,
+    "value": "an",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/an/Firefox%20162.0.1.dmg",
+    "sha256": "4722f9d667a52757be5072af2a3c77635fb2e686adae4cb12537af43bf8e9e47"
+   },
+   {
+    "languages": [
+     "ar"
+    ],
+    "default": false,
+    "value": "ar",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ar/Firefox%20162.0.1.dmg",
+    "sha256": "7ee817d129f7e1e43f65ef0e44ef0a2c302c9c3490052daee29ff3e4bf9bddfc"
+   },
+   {
+    "languages": [
+     "ast"
+    ],
+    "default": false,
+    "value": "ast",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ast/Firefox%20162.0.1.dmg",
+    "sha256": "8c3a98794c3bf1c8565a9cf3b2f26f9dfc0bff3e472209d4bf567ad0e482152c"
+   },
+   {
+    "languages": [
+     "az"
+    ],
+    "default": false,
+    "value": "az",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/az/Firefox%20162.0.1.dmg",
+    "sha256": "e153328f1e0558868c335f98c095bb41188a2937af8eebc511b7b73620317552"
+   },
+   {
+    "languages": [
+     "be"
+    ],
+    "default": false,
+    "value": "be",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/be/Firefox%20162.0.1.dmg",
+    "sha256": "8dd0cc7416455ea0f067bdc88173579d8c013bc9b239672210c56fe3c141acad"
+   },
+   {
+    "languages": [
+     "bg"
+    ],
+    "default": false,
+    "value": "bg",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/bg/Firefox%20162.0.1.dmg",
+    "sha256": "c9a20ac9488e956ace055bf059c891f396441377820620d204dffa44394b4b39"
+   },
+   {
+    "languages": [
+     "bn"
+    ],
+    "default": false,
+    "value": "bn",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/bn/Firefox%20162.0.1.dmg",
+    "sha256": "56c1daf29885cc48ce41a1ec6de71794ad805497615031cbb518194457251768"
+   },
+   {
+    "languages": [
+     "br"
+    ],
+    "default": false,
+    "value": "br",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/br/Firefox%20162.0.1.dmg",
+    "sha256": "e39a58fa0344a1adb1fdaf1de1924d712165cede8aa26aa85ae1c8cb5b1328ff"
+   },
+   {
+    "languages": [
+     "bs"
+    ],
+    "default": false,
+    "value": "bs",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/bs/Firefox%20162.0.1.dmg",
+    "sha256": "aa9a45be81e06d48f5231cb772dcbc6defa8e02197fff807ab818000652f2e0b"
+   },
+   {
+    "languages": [
+     "ca"
+    ],
+    "default": false,
+    "value": "ca",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ca/Firefox%20162.0.1.dmg",
+    "sha256": "621cdbcb3284c1cce0f1045a884bdcd54ac6d8a0c469b181d895a0e4176a2f21"
+   },
+   {
+    "languages": [
+     "cak"
+    ],
+    "default": false,
+    "value": "cak",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/cak/Firefox%20162.0.1.dmg",
+    "sha256": "613436d83cb5b4a1e689daa47566b3108c630e1fec8e0ccaa1173cc848a7d183"
+   },
+   {
+    "languages": [
+     "cs"
+    ],
+    "default": false,
+    "value": "cs",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/cs/Firefox%20162.0.1.dmg",
+    "sha256": "ef0bea08f2e01c96c493b4b54efbc40678740cdd682423f9dced5d6d1a1a7e58"
+   },
+   {
+    "languages": [
+     "cy"
+    ],
+    "default": false,
+    "value": "cy",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/cy/Firefox%20162.0.1.dmg",
+    "sha256": "ee7df0be39ff868fd03418debe4267da944f86e9a16bb0b91299ad60b1fd741a"
+   },
+   {
+    "languages": [
+     "da"
+    ],
+    "default": false,
+    "value": "da",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/da/Firefox%20162.0.1.dmg",
+    "sha256": "ab8d2d2b0d60099cd7c6913bbfcb2ef9cf4a2198cd83445961eab3350388d625"
+   },
+   {
+    "languages": [
+     "de"
+    ],
+    "default": false,
+    "value": "de",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/de/Firefox%20162.0.1.dmg",
+    "sha256": "cafc24fd186a9637221478c1157a67e31e183f4d6c4b82e99c5584f01a745446"
+   },
+   {
+    "languages": [
+     "dsb"
+    ],
+    "default": false,
+    "value": "dsb",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/dsb/Firefox%20162.0.1.dmg",
+    "sha256": "053aef47472143258310d17fb029698b9f32ee716903e05f825be92fed2a86bb"
+   },
+   {
+    "languages": [
+     "el"
+    ],
+    "default": false,
+    "value": "el",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/el/Firefox%20162.0.1.dmg",
+    "sha256": "faf8697b3b37e89d3a3bdf62ee3441f832ef91d95ecdded345b6a9a3f0fd21eb"
+   },
+   {
+    "languages": [
+     "en-CA"
+    ],
+    "default": false,
+    "value": "en-CA",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-CA/Firefox%20162.0.1.dmg",
+    "sha256": "6c7e0ca5624609035daee6ba2d8ec85d85df6252b59e1e8817cd577bfae31229"
+   },
+   {
+    "languages": [
+     "en-GB"
+    ],
+    "default": false,
+    "value": "en-GB",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/en-GB/Firefox%20162.0.1.dmg",
+    "sha256": "7782e32a4bf82fb3dd5d5452ac464b2d94d8576735508677debe42522973faa5"
+   },
+   {
+    "languages": [
+     "en"
+    ],
+    "default": true,
+    "value": "en-US"
+   },
+   {
+    "languages": [
+     "eo"
+    ],
+    "default": false,
+    "value": "eo",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/eo/Firefox%20162.0.1.dmg",
+    "sha256": "655797d43c58f6b7b8952e101b5eaf2f1d72d25f2c5baa77a2ee33c2d14b3f1c"
+   },
+   {
+    "languages": [
+     "es-AR"
+    ],
+    "default": false,
+    "value": "es-AR",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/es-AR/Firefox%20162.0.1.dmg",
+    "sha256": "a08c8dd655b43ed185f922d7bcd763def3eecc6bba19f1e15ce3df841cf7b15e"
+   },
+   {
+    "languages": [
+     "es-CL"
+    ],
+    "default": false,
+    "value": "es-CL",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/es-CL/Firefox%20162.0.1.dmg",
+    "sha256": "9d3b76f8d3522a27c933a942a89a2107f4536bf5f650d922384fd74ef4928114"
+   },
+   {
+    "languages": [
+     "es-ES"
+    ],
+    "default": false,
+    "value": "es-ES",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/es-ES/Firefox%20162.0.1.dmg",
+    "sha256": "635ba28b1eb909910dea1c797122dcabd997dd8a5371ddf6f55cd94672b1198b"
+   },
+   {
+    "languages": [
+     "es-MX"
+    ],
+    "default": false,
+    "value": "es-MX",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/es-MX/Firefox%20162.0.1.dmg",
+    "sha256": "8e148fa83410d2c9d9fd0c9d713aca05ef3e0facca5ddb3fba59b21620c0032f"
+   },
+   {
+    "languages": [
+     "et"
+    ],
+    "default": false,
+    "value": "et",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/et/Firefox%20162.0.1.dmg",
+    "sha256": "13798bf8c9e3b7dd366d4e6e9650b8571e397d5d63e57c721ff62a01eafa9df1"
+   },
+   {
+    "languages": [
+     "eu"
+    ],
+    "default": false,
+    "value": "eu",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/eu/Firefox%20162.0.1.dmg",
+    "sha256": "85902d2b84c39cc25bd984012603ca2d0d6dd0f1613dbd7949281224ed6ed59c"
+   },
+   {
+    "languages": [
+     "fa"
+    ],
+    "default": false,
+    "value": "fa",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/fa/Firefox%20162.0.1.dmg",
+    "sha256": "4491fdd768792689497bfdafc6cf4806011298b72c2105f33de7608fd9f6fdb7"
+   },
+   {
+    "languages": [
+     "ff"
+    ],
+    "default": false,
+    "value": "ff",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ff/Firefox%20162.0.1.dmg",
+    "sha256": "c41e053f28cfff6eab67e8a9bee1e2f804caab1631020726127bdb83e841d4d9"
+   },
+   {
+    "languages": [
+     "fi"
+    ],
+    "default": false,
+    "value": "fi",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/fi/Firefox%20162.0.1.dmg",
+    "sha256": "42efa6126ac2bf7881bc15166adf1e1c3a62947d5962f11d029e10b92d31771f"
+   },
+   {
+    "languages": [
+     "fr"
+    ],
+    "default": false,
+    "value": "fr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/fr/Firefox%20162.0.1.dmg",
+    "sha256": "e773b137f8e5f368454c2d13018a1a9b48fc5ae14215ee618e5801ce330ee2f8"
+   },
+   {
+    "languages": [
+     "fur"
+    ],
+    "default": false,
+    "value": "fur",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/fur/Firefox%20162.0.1.dmg",
+    "sha256": "19773e311c73f810037faf40e5e3de404c42d3d8657a2bef20ba1b1a1121a3eb"
+   },
+   {
+    "languages": [
+     "fy"
+    ],
+    "default": false,
+    "value": "fy-NL",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/fy-NL/Firefox%20162.0.1.dmg",
+    "sha256": "a258617dc51cce42b2a72a4401fde77152f43b2e9b2db8c1987204ba12287431"
+   },
+   {
+    "languages": [
+     "ga"
+    ],
+    "default": false,
+    "value": "ga-IE",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ga-IE/Firefox%20162.0.1.dmg",
+    "sha256": "f09e1fc126ed612a65761cb838a2925f048181c0b388633050de5ca3a035bd9d"
+   },
+   {
+    "languages": [
+     "gd"
+    ],
+    "default": false,
+    "value": "gd",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/gd/Firefox%20162.0.1.dmg",
+    "sha256": "d9233ae334635e8a0dd866bd8ea35e120843c6ac706a91b3c9700f816c1e63ce"
+   },
+   {
+    "languages": [
+     "gl"
+    ],
+    "default": false,
+    "value": "gl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/gl/Firefox%20162.0.1.dmg",
+    "sha256": "a33de3ea7aea8e0e9d002dedbea0c6181bfaf54961a57123847f3c8628aee85d"
+   },
+   {
+    "languages": [
+     "gn"
+    ],
+    "default": false,
+    "value": "gn",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/gn/Firefox%20162.0.1.dmg",
+    "sha256": "e5133f6b3cee69df92497a3af00d638ca157a6915e1e5081e43947ca93a60279"
+   },
+   {
+    "languages": [
+     "gu"
+    ],
+    "default": false,
+    "value": "gu-IN",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/gu-IN/Firefox%20162.0.1.dmg",
+    "sha256": "368f9ef4871328b3d24c49f31f803785c1907f44152987d34b02711875bb4e04"
+   },
+   {
+    "languages": [
+     "he"
+    ],
+    "default": false,
+    "value": "he",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/he/Firefox%20162.0.1.dmg",
+    "sha256": "e4f441ab1500b7f8d5e3d1df99a60c0501e9a9e9d531a807c346c99660d74286"
+   },
+   {
+    "languages": [
+     "hi"
+    ],
+    "default": false,
+    "value": "hi-IN",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hi-IN/Firefox%20162.0.1.dmg",
+    "sha256": "247c5f6b8ab8ace820f838516110659f1eae4495dc65d44303ab6dffeafc8a5f"
+   },
+   {
+    "languages": [
+     "hr"
+    ],
+    "default": false,
+    "value": "hr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hr/Firefox%20162.0.1.dmg",
+    "sha256": "7bb74c32e08bc757563536ef7a8e49011fe7b4f73e5d2a50c52429737a79c4b1"
+   },
+   {
+    "languages": [
+     "hsb"
+    ],
+    "default": false,
+    "value": "hsb",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hsb/Firefox%20162.0.1.dmg",
+    "sha256": "35ab20b6fcff0b0f5c8756cb9212ed2c28b397f609f6793937751099a49f4827"
+   },
+   {
+    "languages": [
+     "hu"
+    ],
+    "default": false,
+    "value": "hu",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hu/Firefox%20162.0.1.dmg",
+    "sha256": "7b432df866dc0325e05bb4810418890f446c04acb2bb985258f8098fe01e341d"
+   },
+   {
+    "languages": [
+     "hy"
+    ],
+    "default": false,
+    "value": "hy-AM",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hy-AM/Firefox%20162.0.1.dmg",
+    "sha256": "308dfbc22fa315c2dbaa5d727b4807a608674879c23b5a4d367c10396219f50b"
+   },
+   {
+    "languages": [
+     "ia"
+    ],
+    "default": false,
+    "value": "ia",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ia/Firefox%20162.0.1.dmg",
+    "sha256": "90685d0cae631a577016781ca39b56501ab0b49e3b87093b245bc3f3df389192"
+   },
+   {
+    "languages": [
+     "id"
+    ],
+    "default": false,
+    "value": "id",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/id/Firefox%20162.0.1.dmg",
+    "sha256": "28cf8a050c4952f72d5c3484b1587511d72ec5a094c9063b640841a38136ea90"
+   },
+   {
+    "languages": [
+     "in"
+    ],
+    "default": false,
+    "value": "hi-IN",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/hi-IN/Firefox%20162.0.1.dmg",
+    "sha256": "247c5f6b8ab8ace820f838516110659f1eae4495dc65d44303ab6dffeafc8a5f"
+   },
+   {
+    "languages": [
+     "is"
+    ],
+    "default": false,
+    "value": "is",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/is/Firefox%20162.0.1.dmg",
+    "sha256": "ead880821d7b3a0c2712d09d6636ca6c5a2a0499cef74fc5b646e7c83136c453"
+   },
+   {
+    "languages": [
+     "it"
+    ],
+    "default": false,
+    "value": "it",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/it/Firefox%20162.0.1.dmg",
+    "sha256": "1c0943e96157928612c08dda4e92404d4b87547ed913f822aa14c207f85cd675"
+   },
+   {
+    "languages": [
+     "ja"
+    ],
+    "default": false,
+    "value": "ja-JP-mac",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ja-JP-mac/Firefox%20162.0.1.dmg",
+    "sha256": "4f3b45b6f5e984bd66907c8d2730e9d1df3b057e73962b07e565c6120ecf9d7e"
+   },
+   {
+    "languages": [
+     "ka"
+    ],
+    "default": false,
+    "value": "ka",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ka/Firefox%20162.0.1.dmg",
+    "sha256": "916d801c8a54349ec57610f922154ff2d5d5070f863162f96d17e6152188f795"
+   },
+   {
+    "languages": [
+     "kab"
+    ],
+    "default": false,
+    "value": "kab",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/kab/Firefox%20162.0.1.dmg",
+    "sha256": "0280ba625f57020c28074db5a6c434a6c51b697a1782fc7b64cc911a5c6df9a2"
+   },
+   {
+    "languages": [
+     "kk"
+    ],
+    "default": false,
+    "value": "kk",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/kk/Firefox%20162.0.1.dmg",
+    "sha256": "7d8f35a01c51c7f2d7d0bb97093d26c721a5b92ec22b694ab94710b37a9d178c"
+   },
+   {
+    "languages": [
+     "km"
+    ],
+    "default": false,
+    "value": "km",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/km/Firefox%20162.0.1.dmg",
+    "sha256": "f2edb513da36053f0f2315eee969cb67749b019d56d5d1345ab5da6b3ac4633c"
+   },
+   {
+    "languages": [
+     "kn"
+    ],
+    "default": false,
+    "value": "kn",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/kn/Firefox%20162.0.1.dmg",
+    "sha256": "a4fc84a1b4e607b30b6867a45c0a4161d4ffd7a1210908a8d5ad9fc65e54895f"
+   },
+   {
+    "languages": [
+     "ko"
+    ],
+    "default": false,
+    "value": "ko",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ko/Firefox%20162.0.1.dmg",
+    "sha256": "57f5bcd0ef808aaf79fe13984a689c2915193fb4b18ed2b79531197a8c4faa85"
+   },
+   {
+    "languages": [
+     "lij"
+    ],
+    "default": false,
+    "value": "lij",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/lij/Firefox%20162.0.1.dmg",
+    "sha256": "cfc03856a5fdc2689a6c2a4ac858bade2bd2a06a628bd2d62465bfaf509932cb"
+   },
+   {
+    "languages": [
+     "lt"
+    ],
+    "default": false,
+    "value": "lt",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/lt/Firefox%20162.0.1.dmg",
+    "sha256": "430ab9f11ca6af8d7f63cb2be2b2d39e454ce034564f59c5bcef488bf9ee96cf"
+   },
+   {
+    "languages": [
+     "lv"
+    ],
+    "default": false,
+    "value": "lv",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/lv/Firefox%20162.0.1.dmg",
+    "sha256": "a34277aa9544d5be54897b1d18d5f3f2a9f49a46e498416920b3e8231c459cf2"
+   },
+   {
+    "languages": [
+     "mk"
+    ],
+    "default": false,
+    "value": "mk",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/mk/Firefox%20162.0.1.dmg",
+    "sha256": "bdd72604b21c558a564559bb74d4abecdc27790091a232d8aacc5f44fc7a816b"
+   },
+   {
+    "languages": [
+     "mr"
+    ],
+    "default": false,
+    "value": "mr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/mr/Firefox%20162.0.1.dmg",
+    "sha256": "97df4e3f580cdaa9cd0b6084e50ca5ac905ed64a70f519b224bc193eb2110864"
+   },
+   {
+    "languages": [
+     "ms"
+    ],
+    "default": false,
+    "value": "ms",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ms/Firefox%20162.0.1.dmg",
+    "sha256": "efd79fec0b7c74da90b0045137626cfde23b7b351af555242f336abe95e3317f"
+   },
+   {
+    "languages": [
+     "my"
+    ],
+    "default": false,
+    "value": "my",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/my/Firefox%20162.0.1.dmg",
+    "sha256": "b4d83b6c27bb6d4c68b0343ec3cad7756d7eb37795e7db0cc7cdc34f5e88359f"
+   },
+   {
+    "languages": [
+     "nb"
+    ],
+    "default": false,
+    "value": "nb-NO",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/nb-NO/Firefox%20162.0.1.dmg",
+    "sha256": "9036e5664ebc98dbb532acc020b03721ca4368186a98ff3cdbf19ef9d382e377"
+   },
+   {
+    "languages": [
+     "ne"
+    ],
+    "default": false,
+    "value": "ne-NP",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ne-NP/Firefox%20162.0.1.dmg",
+    "sha256": "97f407e138f0320a5973e4289bf823a33aa90f1fc1482fde9d99eab69ad34292"
+   },
+   {
+    "languages": [
+     "nl"
+    ],
+    "default": false,
+    "value": "nl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/nl/Firefox%20162.0.1.dmg",
+    "sha256": "80dfe789794f793ee83a385e696b236c8b627fce326b82c774b0dd11c53210ee"
+   },
+   {
+    "languages": [
+     "nn"
+    ],
+    "default": false,
+    "value": "nn-NO",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/nn-NO/Firefox%20162.0.1.dmg",
+    "sha256": "98e80e24ad53d88a1aa63089ff725d662c37d9eec5f99f85765a0a844eedb021"
+   },
+   {
+    "languages": [
+     "oc"
+    ],
+    "default": false,
+    "value": "oc",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/oc/Firefox%20162.0.1.dmg",
+    "sha256": "3ebe126f533dfc3c524eeedc83df8300c3730ec171c2786d1d8b73db98293f2e"
+   },
+   {
+    "languages": [
+     "pa-IN"
+    ],
+    "default": false,
+    "value": "pa-IN",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/pa-IN/Firefox%20162.0.1.dmg",
+    "sha256": "8c150c02704c3b8dc62495f2ff68b1d000c8ccde16495b95fffe14a3cdc58499"
+   },
+   {
+    "languages": [
+     "pl"
+    ],
+    "default": false,
+    "value": "pl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/pl/Firefox%20162.0.1.dmg",
+    "sha256": "21ebe2c6907700fde3849ca75f54bebc298e1dd5968f70462d5d00c80d9ecb44"
+   },
+   {
+    "languages": [
+     "pt-BR"
+    ],
+    "default": false,
+    "value": "pt-BR",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/pt-BR/Firefox%20162.0.1.dmg",
+    "sha256": "301244182176ec14b34b07adffc357405662f60fa489b7bd289ca9bdebe1b8f7"
+   },
+   {
+    "languages": [
+     "pt"
+    ],
+    "default": false,
+    "value": "pt-PT",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/pt-PT/Firefox%20162.0.1.dmg",
+    "sha256": "38ad0ddc71b70ed7c640967f5555d8f7c83dccc29e48e41e396d7d15810ebbf8"
+   },
+   {
+    "languages": [
+     "rm"
+    ],
+    "default": false,
+    "value": "rm",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/rm/Firefox%20162.0.1.dmg",
+    "sha256": "9b06d47cc39c11fed23e15aa22b1a7ba0e39c8b5ca216c813e2805edbf566dcd"
+   },
+   {
+    "languages": [
+     "ro"
+    ],
+    "default": false,
+    "value": "ro",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ro/Firefox%20162.0.1.dmg",
+    "sha256": "929da7f839e728b9b1b5b584ef732677ca2bafb52423ec2130a66037494e18e3"
+   },
+   {
+    "languages": [
+     "ru"
+    ],
+    "default": false,
+    "value": "ru",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ru/Firefox%20162.0.1.dmg",
+    "sha256": "acc6bed37a5822691b429b28cdf80cf5f362c918da26b705bacf5536483c15d4"
+   },
+   {
+    "languages": [
+     "sat"
+    ],
+    "default": false,
+    "value": "sat",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sat/Firefox%20162.0.1.dmg",
+    "sha256": "e9b5b30e2afe4b709070637087f889efc577b22e0c8ebba5af6b8e89775bd5fe"
+   },
+   {
+    "languages": [
+     "sc"
+    ],
+    "default": false,
+    "value": "sc",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sc/Firefox%20162.0.1.dmg",
+    "sha256": "7602807fac5070ae17cbc12172b4606c1ebe48d08e5e8374f4281eb0ec550cfc"
+   },
+   {
+    "languages": [
+     "sco"
+    ],
+    "default": false,
+    "value": "sco",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sco/Firefox%20162.0.1.dmg",
+    "sha256": "ec184204dcb465f828fb28ce75f407531a8b9046b7ad2e1149eedc4efddd3c17"
+   },
+   {
+    "languages": [
+     "si"
+    ],
+    "default": false,
+    "value": "si",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/si/Firefox%20162.0.1.dmg",
+    "sha256": "730cecd8d2494ff1385ea342aaca01fc46998f7a59fb2dc0a03627cf198ad0e0"
+   },
+   {
+    "languages": [
+     "sk"
+    ],
+    "default": false,
+    "value": "sk",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sk/Firefox%20162.0.1.dmg",
+    "sha256": "4db818dec8be1ffed997a780cf5f0fbfbef06521a551f70012c435cfc9056c66"
+   },
+   {
+    "languages": [
+     "skr"
+    ],
+    "default": false,
+    "value": "skr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/skr/Firefox%20162.0.1.dmg",
+    "sha256": "25ddef148046a3b4c3ec6674439675d4b46b3aa5efaf32878fb3efd95864705a"
+   },
+   {
+    "languages": [
+     "sl"
+    ],
+    "default": false,
+    "value": "sl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sl/Firefox%20162.0.1.dmg",
+    "sha256": "ae151c3d415d5e0bf286b453caa3e98e2ca898b7f0709a38b836c45db178d6b0"
+   },
+   {
+    "languages": [
+     "son"
+    ],
+    "default": false,
+    "value": "son",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/son/Firefox%20162.0.1.dmg",
+    "sha256": "f3e184b55a009a0289aab1f9edb11a2b04c9e0aa14d74b409dfa20cf1a901bb6"
+   },
+   {
+    "languages": [
+     "sq"
+    ],
+    "default": false,
+    "value": "sq",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sq/Firefox%20162.0.1.dmg",
+    "sha256": "11d003cbffb3ac7ae2cc14c2a173b6c00c2c8112b132b69a47f2268a409fb145"
+   },
+   {
+    "languages": [
+     "sr"
+    ],
+    "default": false,
+    "value": "sr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sr/Firefox%20162.0.1.dmg",
+    "sha256": "c9425a7edc98246a46ddd6f282c383506c095695e90632366680e2c8b057e67d"
+   },
+   {
+    "languages": [
+     "sv"
+    ],
+    "default": false,
+    "value": "sv-SE",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/sv-SE/Firefox%20162.0.1.dmg",
+    "sha256": "535fa357cb211703be49c186e8a23e145fbefedd193643caa6047c90b694bea1"
+   },
+   {
+    "languages": [
+     "szl"
+    ],
+    "default": false,
+    "value": "szl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/szl/Firefox%20162.0.1.dmg",
+    "sha256": "5c46cd2a18c447cd45eb69ae9924ac5e8caaf62d037d1bf6c4ead31af583147c"
+   },
+   {
+    "languages": [
+     "ta"
+    ],
+    "default": false,
+    "value": "ta",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ta/Firefox%20162.0.1.dmg",
+    "sha256": "734176144c0484c5f7c13074064e85b51a5f4d35ec125ff73710baf8e79fd8dc"
+   },
+   {
+    "languages": [
+     "te"
+    ],
+    "default": false,
+    "value": "te",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/te/Firefox%20162.0.1.dmg",
+    "sha256": "33ced5682965351576582f1bb623d50550b0605366cd42434456a2e7e8bfbfb9"
+   },
+   {
+    "languages": [
+     "tg"
+    ],
+    "default": false,
+    "value": "tg",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/tg/Firefox%20162.0.1.dmg",
+    "sha256": "ebbe8a65a7771d96eb50a66462ffaa8c494cbc7fb0d3fa3fc08ce3c5c7e88670"
+   },
+   {
+    "languages": [
+     "th"
+    ],
+    "default": false,
+    "value": "th",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/th/Firefox%20162.0.1.dmg",
+    "sha256": "09b1aa71bedf04e443da0ad9ed06c48a38b54e5fea8224f6a6d1c72aebb985fe"
+   },
+   {
+    "languages": [
+     "tl"
+    ],
+    "default": false,
+    "value": "tl",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/tl/Firefox%20162.0.1.dmg",
+    "sha256": "e3da47062a88955d89deb2137883a3e68e9c05665bdc6d189cbd2684b63e1735"
+   },
+   {
+    "languages": [
+     "tr"
+    ],
+    "default": false,
+    "value": "tr",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/tr/Firefox%20162.0.1.dmg",
+    "sha256": "808756a742b4f97b76b5ea69562cc73eb664de8b2c25cc82cb8e1c0b423bf6bc"
+   },
+   {
+    "languages": [
+     "trs"
+    ],
+    "default": false,
+    "value": "trs",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/trs/Firefox%20162.0.1.dmg",
+    "sha256": "eeb9e3d1326bd271bfbe13b6597900699731a4b82ea44d7bb9c656bfd5c39b50"
+   },
+   {
+    "languages": [
+     "uk"
+    ],
+    "default": false,
+    "value": "uk",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/uk/Firefox%20162.0.1.dmg",
+    "sha256": "c853df8953ecf04131087f4a7527a473846a4bedd9b6fa0be74c103a1a3219a7"
+   },
+   {
+    "languages": [
+     "ur"
+    ],
+    "default": false,
+    "value": "ur",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/ur/Firefox%20162.0.1.dmg",
+    "sha256": "b2519fde9ca5db9a04ccebfc834d9b9d97e096a8df4f1c2ddbef96b2e1804bb1"
+   },
+   {
+    "languages": [
+     "uz"
+    ],
+    "default": false,
+    "value": "uz",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/uz/Firefox%20162.0.1.dmg",
+    "sha256": "8ed2f606d87d67c51a1d6b25276116017e7f1668f80c264be87a10be0cbec606"
+   },
+   {
+    "languages": [
+     "vi"
+    ],
+    "default": false,
+    "value": "vi",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/vi/Firefox%20162.0.1.dmg",
+    "sha256": "ef56c8bfa366261c0d5ea8d788f6d584a5d0bdc27332b191a36699b97cdf4f91"
+   },
+   {
+    "languages": [
+     "xh"
+    ],
+    "default": false,
+    "value": "xh",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/xh/Firefox%20162.0.1.dmg",
+    "sha256": "4f1ec5610717fc154dc61284a6f05da2f9f4910c997ccff5dab53833b6a16171"
+   },
+   {
+    "languages": [
+     "zh-TW"
+    ],
+    "default": false,
+    "value": "zh-TW",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/zh-TW/Firefox%20162.0.1.dmg",
+    "sha256": "3b09e40bc733d5afa1bbcb08cc68c7e8e8dfcbc655594423ad6c5423f259bf3d"
+   },
+   {
+    "languages": [
+     "zh"
+    ],
+    "default": false,
+    "value": "zh-CN",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0.1/mac/zh-CN/Firefox%20162.0.1.dmg",
+    "sha256": "b91c37bd376d1632d828b160ce6c73816482f73adfc944ca4323ee7e33369dcd"
+   }
+  ],
+  "variations": {},
+  "supported_platforms": [
+   "golden_gate",
+   "arm64_golden_gate",
+   "tahoe",
+   "arm64_tahoe",
+   "sequoia",
+   "arm64_sequoia",
+   "sonoma",
+   "arm64_sonoma",
+   "ventura",
+   "arm64_ventura",
+   "monterey",
+   "arm64_monterey",
+   "big_sur",
+   "arm64_big_sur"
+  ],
+  "analytics": {
+   "install": {
+    "30d": {
+     "firefox": 56523
+    },
+    "90d": {
+     "firefox": 81900
+    },
+    "365d": {
+     "firefox": 220662
+    }
+   }
+  },
+  "generated_date": "2026-12-17"
+ },
+ {
+  "token": "docker-desktop",
+  "full_token": "docker-desktop",
+  "old_tokens": [
+   "docker"
+  ],
+  "tap": "homebrew/cask",
+  "name": [
+   "Docker Desktop",
+   "Docker Community Edition",
+   "Docker CE"
+  ],
+  "desc": "App to build and share containerised applications and microservices",
+  "homepage": "https://www.docker.com/products/docker-desktop",
+  "url": "https://desktop.docker.com/mac/main/arm64/249122/Docker.dmg",
+  "url_specs": {},
+  "version": "4.103.0,249122",
+  "autobump": true,
+  "no_autobump_message": null,
+  "skip_livecheck": false,
+  "installed": null,
+  "installed_time": null,
+  "bundle_version": null,
+  "bundle_short_version": null,
+  "pinned": false,
+  "pinned_version": null,
+  "outdated": false,
+  "sha256": "2e2c002a2d9c0a673145115f3cdbe07fc2ab2e9166be269eb414f359f9d07f7e",
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "launchctl": [
+       "com.docker.helper",
+       "com.docker.socket",
+       "com.docker.vmnetd"
+      ],
+      "quit": [
+       "com.docker.docker",
+       "com.electron.dockerdesktop"
+      ],
+      "delete": [
+       "/Library/PrivilegedHelperTools/com.docker.socket",
+       "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+      ],
+      "rmdir": "~/.docker/bin"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Docker.app"
+    ],
+    "target": "/Applications/Docker.app"
+   },
+   {
+    "binary": [
+     "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+     {
+      "target": "/usr/local/bin/docker-credential-desktop"
+     }
+    ],
+    "target": "/usr/local/bin/docker-credential-desktop"
+   },
+   {
+    "binary": [
+     "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+     {
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     }
+    ],
+    "target": "/usr/local/bin/docker-credential-osxkeychain"
+   },
+   {
+    "binary": [
+     "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+     {
+      "target": "/usr/local/bin/kubectl.docker"
+     }
+    ],
+    "target": "/usr/local/bin/kubectl.docker"
+   },
+   {
+    "binary": [
+     "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+     {
+      "target": "/usr/local/cli-plugins/docker-compose"
+     }
+    ],
+    "target": "/usr/local/cli-plugins/docker-compose"
+   },
+   {
+    "binary": [
+     "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+     {
+      "target": "/usr/local/bin/docker"
+     }
+    ],
+    "target": "/usr/local/bin/docker"
+   },
+   {
+    "bash_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+   },
+   {
+    "bash_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+   },
+   {
+    "zsh_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+   },
+   {
+    "zsh_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+   },
+   {
+    "fish_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+   },
+   {
+    "fish_completion": [
+     "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+    ],
+    "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+   },
+   {
+    "postflight_steps": [
+     {
+      "steps": [
+       {
+        "source": {
+         "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+        },
+        "target": {
+         "path": "/usr/local/bin/kubectl"
+        },
+        "force": true,
+        "uninstall": true,
+        "sudo": "if_needed",
+        "guards": [
+         {
+          "path": "/usr/local/bin/kubectl",
+          "condition": "unless_exists",
+          "id": "1"
+         }
+        ],
+        "type": "symlink"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "zap": [
+     {
+      "trash": [
+       "/usr/local/bin/docker-compose.backup",
+       "/usr/local/bin/docker.backup",
+       "~/.docker",
+       "~/Library/Application Scripts/com.docker.helper",
+       "~/Library/Application Scripts/group.com.docker",
+       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+       "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+       "~/Library/Application Support/Docker Desktop",
+       "~/Library/Application Support/docker-secrets-engine",
+       "~/Library/Caches/com.docker.docker",
+       "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+       "~/Library/Caches/Docker Desktop",
+       "~/Library/Caches/docker-secrets-engine",
+       "~/Library/Caches/KSCrashReports/Docker",
+       "~/Library/Containers/com.docker.docker",
+       "~/Library/Containers/com.docker.helper",
+       "~/Library/Group Containers/group.com.docker",
+       "~/Library/HTTPStorages/com.docker.docker",
+       "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+       "~/Library/Logs/Docker Desktop",
+       "~/Library/Preferences/com.docker.docker.plist",
+       "~/Library/Preferences/com.electron.docker-frontend.plist",
+       "~/Library/Preferences/com.electron.dockerdesktop.plist",
+       "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+       "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+      ],
+      "rmdir": [
+       "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+       "~/Library/Caches/KSCrashReports"
+      ]
+     }
+    ]
+   }
+  ],
+  "caveats": null,
+  "caveats_rosetta": null,
+  "depends_on": {
+   "macos": {
+    ">=": [
+     "14"
+    ]
+   }
+  },
+  "conflicts_with": {
+   "cask": [
+    "rancher"
+   ]
+  },
+  "container": null,
+  "rename": [],
+  "auto_updates": true,
+  "deprecated": false,
+  "deprecation_date": null,
+  "deprecation_reason": null,
+  "deprecation_replacement_formula": null,
+  "deprecation_replacement_cask": null,
+  "deprecate_args": null,
+  "disabled": false,
+  "disable_date": null,
+  "disable_reason": null,
+  "disable_replacement_formula": null,
+  "disable_replacement_cask": null,
+  "disable_args": null,
+  "tap_git_head": "6160b347e611ca457a53ab1d68c5fa3e36de00a5",
+  "languages": [],
+  "ruby_source_path": "Casks/d/docker-desktop.rb",
+  "ruby_source_checksum": {
+   "sha256": "8afdecfa973d57514a57f9743da9a435d3e4db1847074c2c03e52a508e31b6c1"
+  },
+  "variations": {
+   "golden_gate": {
+    "url": "https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg",
+    "sha256": "9f582a31429862111ef42e310a6199f5e9be33df0d6e8b48a94aff809d4d66ad",
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": [
+         "com.docker.helper",
+         "com.docker.socket",
+         "com.docker.vmnetd"
+        ],
+        "quit": [
+         "com.docker.docker",
+         "com.electron.dockerdesktop"
+        ],
+        "delete": [
+         "/Library/PrivilegedHelperTools/com.docker.socket",
+         "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+        ],
+        "rmdir": "~/.docker/bin"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Docker.app"
+      ],
+      "target": "/Applications/Docker.app"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+       {
+        "target": "/usr/local/bin/docker-credential-desktop"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-desktop"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+       {
+        "target": "/usr/local/bin/docker-credential-osxkeychain"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
+       {
+        "target": "/usr/local/bin/hyperkit"
+       }
+      ],
+      "target": "/usr/local/bin/hyperkit"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+       {
+        "target": "/usr/local/cli-plugins/docker-compose"
+       }
+      ],
+      "target": "/usr/local/cli-plugins/docker-compose"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+       {
+        "target": "/usr/local/bin/kubectl.docker"
+       }
+      ],
+      "target": "/usr/local/bin/kubectl.docker"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+       {
+        "target": "/usr/local/bin/docker"
+       }
+      ],
+      "target": "/usr/local/bin/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+     },
+     {
+      "postflight_steps": [
+       {
+        "steps": [
+         {
+          "source": {
+           "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+          },
+          "target": {
+           "path": "/usr/local/bin/kubectl"
+          },
+          "force": true,
+          "uninstall": true,
+          "sudo": "if_needed",
+          "guards": [
+           {
+            "path": "/usr/local/bin/kubectl",
+            "condition": "unless_exists",
+            "id": "1"
+           }
+          ],
+          "type": "symlink"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "zap": [
+       {
+        "trash": [
+         "/usr/local/bin/docker-compose.backup",
+         "/usr/local/bin/docker.backup",
+         "~/.docker",
+         "~/Library/Application Scripts/com.docker.helper",
+         "~/Library/Application Scripts/group.com.docker",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+         "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+         "~/Library/Application Support/Docker Desktop",
+         "~/Library/Application Support/docker-secrets-engine",
+         "~/Library/Caches/com.docker.docker",
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+         "~/Library/Caches/Docker Desktop",
+         "~/Library/Caches/docker-secrets-engine",
+         "~/Library/Caches/KSCrashReports/Docker",
+         "~/Library/Containers/com.docker.docker",
+         "~/Library/Containers/com.docker.helper",
+         "~/Library/Group Containers/group.com.docker",
+         "~/Library/HTTPStorages/com.docker.docker",
+         "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+         "~/Library/Logs/Docker Desktop",
+         "~/Library/Preferences/com.docker.docker.plist",
+         "~/Library/Preferences/com.electron.docker-frontend.plist",
+         "~/Library/Preferences/com.electron.dockerdesktop.plist",
+         "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+         "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+        ],
+        "rmdir": [
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+         "~/Library/Caches/KSCrashReports"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "tahoe": {
+    "url": "https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg",
+    "sha256": "9f582a31429862111ef42e310a6199f5e9be33df0d6e8b48a94aff809d4d66ad",
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": [
+         "com.docker.helper",
+         "com.docker.socket",
+         "com.docker.vmnetd"
+        ],
+        "quit": [
+         "com.docker.docker",
+         "com.electron.dockerdesktop"
+        ],
+        "delete": [
+         "/Library/PrivilegedHelperTools/com.docker.socket",
+         "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+        ],
+        "rmdir": "~/.docker/bin"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Docker.app"
+      ],
+      "target": "/Applications/Docker.app"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+       {
+        "target": "/usr/local/bin/docker-credential-desktop"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-desktop"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+       {
+        "target": "/usr/local/bin/docker-credential-osxkeychain"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
+       {
+        "target": "/usr/local/bin/hyperkit"
+       }
+      ],
+      "target": "/usr/local/bin/hyperkit"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+       {
+        "target": "/usr/local/cli-plugins/docker-compose"
+       }
+      ],
+      "target": "/usr/local/cli-plugins/docker-compose"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+       {
+        "target": "/usr/local/bin/kubectl.docker"
+       }
+      ],
+      "target": "/usr/local/bin/kubectl.docker"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+       {
+        "target": "/usr/local/bin/docker"
+       }
+      ],
+      "target": "/usr/local/bin/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+     },
+     {
+      "postflight_steps": [
+       {
+        "steps": [
+         {
+          "source": {
+           "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+          },
+          "target": {
+           "path": "/usr/local/bin/kubectl"
+          },
+          "force": true,
+          "uninstall": true,
+          "sudo": "if_needed",
+          "guards": [
+           {
+            "path": "/usr/local/bin/kubectl",
+            "condition": "unless_exists",
+            "id": "1"
+           }
+          ],
+          "type": "symlink"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "zap": [
+       {
+        "trash": [
+         "/usr/local/bin/docker-compose.backup",
+         "/usr/local/bin/docker.backup",
+         "~/.docker",
+         "~/Library/Application Scripts/com.docker.helper",
+         "~/Library/Application Scripts/group.com.docker",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+         "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+         "~/Library/Application Support/Docker Desktop",
+         "~/Library/Application Support/docker-secrets-engine",
+         "~/Library/Caches/com.docker.docker",
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+         "~/Library/Caches/Docker Desktop",
+         "~/Library/Caches/docker-secrets-engine",
+         "~/Library/Caches/KSCrashReports/Docker",
+         "~/Library/Containers/com.docker.docker",
+         "~/Library/Containers/com.docker.helper",
+         "~/Library/Group Containers/group.com.docker",
+         "~/Library/HTTPStorages/com.docker.docker",
+         "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+         "~/Library/Logs/Docker Desktop",
+         "~/Library/Preferences/com.docker.docker.plist",
+         "~/Library/Preferences/com.electron.docker-frontend.plist",
+         "~/Library/Preferences/com.electron.dockerdesktop.plist",
+         "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+         "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+        ],
+        "rmdir": [
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+         "~/Library/Caches/KSCrashReports"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "sequoia": {
+    "url": "https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg",
+    "sha256": "9f582a31429862111ef42e310a6199f5e9be33df0d6e8b48a94aff809d4d66ad",
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": [
+         "com.docker.helper",
+         "com.docker.socket",
+         "com.docker.vmnetd"
+        ],
+        "quit": [
+         "com.docker.docker",
+         "com.electron.dockerdesktop"
+        ],
+        "delete": [
+         "/Library/PrivilegedHelperTools/com.docker.socket",
+         "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+        ],
+        "rmdir": "~/.docker/bin"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Docker.app"
+      ],
+      "target": "/Applications/Docker.app"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+       {
+        "target": "/usr/local/bin/docker-credential-desktop"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-desktop"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+       {
+        "target": "/usr/local/bin/docker-credential-osxkeychain"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
+       {
+        "target": "/usr/local/bin/hyperkit"
+       }
+      ],
+      "target": "/usr/local/bin/hyperkit"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+       {
+        "target": "/usr/local/cli-plugins/docker-compose"
+       }
+      ],
+      "target": "/usr/local/cli-plugins/docker-compose"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+       {
+        "target": "/usr/local/bin/kubectl.docker"
+       }
+      ],
+      "target": "/usr/local/bin/kubectl.docker"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+       {
+        "target": "/usr/local/bin/docker"
+       }
+      ],
+      "target": "/usr/local/bin/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+     },
+     {
+      "postflight_steps": [
+       {
+        "steps": [
+         {
+          "source": {
+           "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+          },
+          "target": {
+           "path": "/usr/local/bin/kubectl"
+          },
+          "force": true,
+          "uninstall": true,
+          "sudo": "if_needed",
+          "guards": [
+           {
+            "path": "/usr/local/bin/kubectl",
+            "condition": "unless_exists",
+            "id": "1"
+           }
+          ],
+          "type": "symlink"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "zap": [
+       {
+        "trash": [
+         "/usr/local/bin/docker-compose.backup",
+         "/usr/local/bin/docker.backup",
+         "~/.docker",
+         "~/Library/Application Scripts/com.docker.helper",
+         "~/Library/Application Scripts/group.com.docker",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+         "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+         "~/Library/Application Support/Docker Desktop",
+         "~/Library/Application Support/docker-secrets-engine",
+         "~/Library/Caches/com.docker.docker",
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+         "~/Library/Caches/Docker Desktop",
+         "~/Library/Caches/docker-secrets-engine",
+         "~/Library/Caches/KSCrashReports/Docker",
+         "~/Library/Containers/com.docker.docker",
+         "~/Library/Containers/com.docker.helper",
+         "~/Library/Group Containers/group.com.docker",
+         "~/Library/HTTPStorages/com.docker.docker",
+         "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+         "~/Library/Logs/Docker Desktop",
+         "~/Library/Preferences/com.docker.docker.plist",
+         "~/Library/Preferences/com.electron.docker-frontend.plist",
+         "~/Library/Preferences/com.electron.dockerdesktop.plist",
+         "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+         "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+        ],
+        "rmdir": [
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+         "~/Library/Caches/KSCrashReports"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "sonoma": {
+    "url": "https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg",
+    "sha256": "9f582a31429862111ef42e310a6199f5e9be33df0d6e8b48a94aff809d4d66ad",
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": [
+         "com.docker.helper",
+         "com.docker.socket",
+         "com.docker.vmnetd"
+        ],
+        "quit": [
+         "com.docker.docker",
+         "com.electron.dockerdesktop"
+        ],
+        "delete": [
+         "/Library/PrivilegedHelperTools/com.docker.socket",
+         "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+        ],
+        "rmdir": "~/.docker/bin"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Docker.app"
+      ],
+      "target": "/Applications/Docker.app"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+       {
+        "target": "/usr/local/bin/docker-credential-desktop"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-desktop"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+       {
+        "target": "/usr/local/bin/docker-credential-osxkeychain"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
+       {
+        "target": "/usr/local/bin/hyperkit"
+       }
+      ],
+      "target": "/usr/local/bin/hyperkit"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+       {
+        "target": "/usr/local/cli-plugins/docker-compose"
+       }
+      ],
+      "target": "/usr/local/cli-plugins/docker-compose"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+       {
+        "target": "/usr/local/bin/kubectl.docker"
+       }
+      ],
+      "target": "/usr/local/bin/kubectl.docker"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+       {
+        "target": "/usr/local/bin/docker"
+       }
+      ],
+      "target": "/usr/local/bin/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+     },
+     {
+      "postflight_steps": [
+       {
+        "steps": [
+         {
+          "source": {
+           "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+          },
+          "target": {
+           "path": "/usr/local/bin/kubectl"
+          },
+          "force": true,
+          "uninstall": true,
+          "sudo": "if_needed",
+          "guards": [
+           {
+            "path": "/usr/local/bin/kubectl",
+            "condition": "unless_exists",
+            "id": "1"
+           }
+          ],
+          "type": "symlink"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "zap": [
+       {
+        "trash": [
+         "/usr/local/bin/docker-compose.backup",
+         "/usr/local/bin/docker.backup",
+         "~/.docker",
+         "~/Library/Application Scripts/com.docker.helper",
+         "~/Library/Application Scripts/group.com.docker",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+         "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+         "~/Library/Application Support/Docker Desktop",
+         "~/Library/Application Support/docker-secrets-engine",
+         "~/Library/Caches/com.docker.docker",
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+         "~/Library/Caches/Docker Desktop",
+         "~/Library/Caches/docker-secrets-engine",
+         "~/Library/Caches/KSCrashReports/Docker",
+         "~/Library/Containers/com.docker.docker",
+         "~/Library/Containers/com.docker.helper",
+         "~/Library/Group Containers/group.com.docker",
+         "~/Library/HTTPStorages/com.docker.docker",
+         "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+         "~/Library/Logs/Docker Desktop",
+         "~/Library/Preferences/com.docker.docker.plist",
+         "~/Library/Preferences/com.electron.docker-frontend.plist",
+         "~/Library/Preferences/com.electron.dockerdesktop.plist",
+         "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+         "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+        ],
+        "rmdir": [
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+         "~/Library/Caches/KSCrashReports"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "x86_64_linux": {
+    "url": "https://desktop.docker.com/mac/main/amd64/249122/Docker.dmg",
+    "sha256": null,
+    "artifacts": [
+     {
+      "uninstall": [
+       {
+        "launchctl": [
+         "com.docker.helper",
+         "com.docker.socket",
+         "com.docker.vmnetd"
+        ],
+        "quit": [
+         "com.docker.docker",
+         "com.electron.dockerdesktop"
+        ],
+        "delete": [
+         "/Library/PrivilegedHelperTools/com.docker.socket",
+         "/Library/PrivilegedHelperTools/com.docker.vmnetd"
+        ],
+        "rmdir": "~/.docker/bin"
+       }
+      ]
+     },
+     {
+      "app": [
+       "Docker.app"
+      ],
+      "target": "/Applications/Docker.app"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-desktop",
+       {
+        "target": "/usr/local/bin/docker-credential-desktop"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-desktop"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker-credential-osxkeychain",
+       {
+        "target": "/usr/local/bin/docker-credential-osxkeychain"
+       }
+      ],
+      "target": "/usr/local/bin/docker-credential-osxkeychain"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/com.docker.hyperkit",
+       {
+        "target": "/usr/local/bin/hyperkit"
+       }
+      ],
+      "target": "/usr/local/bin/hyperkit"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/cli-plugins/docker-compose",
+       {
+        "target": "/usr/local/cli-plugins/docker-compose"
+       }
+      ],
+      "target": "/usr/local/cli-plugins/docker-compose"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/kubectl",
+       {
+        "target": "/usr/local/bin/kubectl.docker"
+       }
+      ],
+      "target": "/usr/local/bin/kubectl.docker"
+     },
+     {
+      "binary": [
+       "$APPDIR/Docker.app/Contents/Resources/bin/docker",
+       {
+        "target": "/usr/local/bin/docker"
+       }
+      ],
+      "target": "/usr/local/bin/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker"
+     },
+     {
+      "bash_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.bash-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/etc/bash_completion.d/docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker-compose"
+     },
+     {
+      "zsh_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.zsh-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/zsh/site-functions/_docker"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker-compose.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker-compose.fish"
+     },
+     {
+      "fish_completion": [
+       "$APPDIR/Docker.app/Contents/Resources/etc/docker.fish-completion"
+      ],
+      "target": "$HOMEBREW_PREFIX/share/fish/vendor_completions.d/docker.fish"
+     },
+     {
+      "postflight_steps": [
+       {
+        "steps": [
+         {
+          "source": {
+           "path": "{{appdir}}/Docker.app/Contents/Resources/bin/kubectl"
+          },
+          "target": {
+           "path": "/usr/local/bin/kubectl"
+          },
+          "force": true,
+          "uninstall": true,
+          "sudo": "if_needed",
+          "guards": [
+           {
+            "path": "/usr/local/bin/kubectl",
+            "condition": "unless_exists",
+            "id": "1"
+           }
+          ],
+          "type": "symlink"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "zap": [
+       {
+        "trash": [
+         "/usr/local/bin/docker-compose.backup",
+         "/usr/local/bin/docker.backup",
+         "~/.docker",
+         "~/Library/Application Scripts/com.docker.helper",
+         "~/Library/Application Scripts/group.com.docker",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.docker.helper.sfl*",
+         "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.electron.dockerdesktop.sfl*",
+         "~/Library/Application Support/com.bugsnag.Bugsnag/com.docker.docker",
+         "~/Library/Application Support/Docker Desktop",
+         "~/Library/Application Support/docker-secrets-engine",
+         "~/Library/Caches/com.docker.docker",
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data/com.docker.docker",
+         "~/Library/Caches/Docker Desktop",
+         "~/Library/Caches/docker-secrets-engine",
+         "~/Library/Caches/KSCrashReports/Docker",
+         "~/Library/Containers/com.docker.docker",
+         "~/Library/Containers/com.docker.helper",
+         "~/Library/Group Containers/group.com.docker",
+         "~/Library/HTTPStorages/com.docker.docker",
+         "~/Library/HTTPStorages/com.docker.docker.binarycookies",
+         "~/Library/Logs/Docker Desktop",
+         "~/Library/Preferences/com.docker.docker.plist",
+         "~/Library/Preferences/com.electron.docker-frontend.plist",
+         "~/Library/Preferences/com.electron.dockerdesktop.plist",
+         "~/Library/Saved Application State/com.electron.docker-frontend.savedState",
+         "~/Library/Saved Application State/com.electron.dockerdesktop.savedState"
+        ],
+        "rmdir": [
+         "~/Library/Caches/com.plausiblelabs.crashreporter.data",
+         "~/Library/Caches/KSCrashReports"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "arm64_linux": {
+    "sha256": null
+   }
+  },
+  "supported_platforms": [
+   "golden_gate",
+   "arm64_golden_gate",
+   "tahoe",
+   "arm64_tahoe",
+   "sequoia",
+   "arm64_sequoia",
+   "sonoma",
+   "arm64_sonoma"
+  ],
+  "analytics": {
+   "install": {
+    "30d": {
+     "docker-desktop": 65955
+    },
+    "90d": {
+     "docker-desktop": 137496
+    },
+    "365d": {
+     "docker-desktop": 560621
+    }
+   }
+  },
+  "generated_date": "2026-12-17"
+ },
+ {
+  "token": "firefox@esr",
+  "tap": "homebrew/cask",
+  "homepage": "https://www.mozilla.org/en-US/firefox/all/#product-desktop-esr",
+  "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.9.0esr/mac/en-US/Firefox%20153.9.0esr.dmg",
+  "version": "153.9.0",
+  "deprecated": false,
+  "disabled": false,
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "quit": "org.mozilla.firefox",
+      "delete": "/Library/Logs/DiagnosticReports/firefox_*"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Firefox.app"
+    ],
+    "target": "/Applications/Firefox.app"
+   }
+  ],
+  "variations": {}
+ },
+ {
+  "token": "google-chrome",
+  "tap": "homebrew/cask",
+  "homepage": "https://www.google.com/chrome/",
+  "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
+  "version": "159.0.8154.108",
+  "sha256": "no_check",
+  "deprecated": false,
+  "disabled": false,
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "quit": "com.google.Chrome"
+     }
+    ]
+   },
+   {
+    "app": [
+     "Google Chrome.app"
+    ],
+    "target": "/Applications/Google Chrome.app"
+   },
+   {
+    "zap": [
+     {
+      "launchctl": [
+       "com.google.keystone.agent"
+      ],
+      "rmdir": [
+       "/Library/Google"
+      ]
+     }
+    ]
+   }
+  ],
+  "variations": {}
+ },
+ {
+  "token": "zoom",
+  "tap": "homebrew/cask",
+  "homepage": "https://www.zoom.us/",
+  "url": "https://cdn.zoom.us/prod/7.2.5.90525/arm64/zoomusInstallerFull.pkg",
+  "version": "7.2.5.90525",
+  "deprecated": false,
+  "disabled": false,
+  "artifacts": [
+   {
+    "uninstall": [
+     {
+      "launchctl": [
+       "us.zoom.updater"
+      ],
+      "signal": [
+       "KILL",
+       "us.zoom.xos"
+      ],
+      "pkgutil": "us.zoom.pkg.videomeeting",
+      "delete": [
+       "/Applications/zoom.us.app"
+      ]
+     }
+    ]
+   },
+   {
+    "pkg": [
+     "zoomusInstallerFull.pkg"
+    ]
+   },
+   {
+    "postflight_steps": [
+     {
+      "steps": [
+       {
+        "name": "/Applications/zoom.us.app",
+        "attempts": 3
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "variations": {
+   "tahoe": {
+    "url": "https://cdn.zoom.us/prod/7.2.5.90525/zoomusInstallerFull.pkg"
+   },
+   "sequoia": {
+    "url": "https://cdn.zoom.us/prod/7.2.5.90525/zoomusInstallerFull.pkg"
+   },
+   "x86_64_linux": {
+    "url": "https://cdn.zoom.us/prod/7.2.5.6661/zoom_x86_64.tar.xz",
+    "version": "7.2.5.6661",
+    "depends_on": {
+     "arch": [
+      {
+       "type": "intel",
+       "bits": 64
+      }
+     ]
+    }
+   }
+  }
+ },
+ {
+  "token": "some-tool",
+  "tap": "homebrew/cask",
+  "url": "https://example.com/SomeTool.zip",
+  "version": "latest",
+  "artifacts": [
+   {
+    "app": [
+     "Some Tool.app"
+    ]
+   }
+  ]
+ },
+ {
+  "token": "old-thing",
+  "tap": "homebrew/cask",
+  "url": "https://example.com/Old.dmg",
+  "version": "1.0",
+  "deprecated": true,
+  "artifacts": [
+   {
+    "app": [
+     "Old Thing.app"
+    ]
+   }
+  ]
+ },
+ {
+  "token": "dup-a",
+  "tap": "homebrew/cask",
+  "url": "https://example.com/a.dmg",
+  "version": "2.0",
+  "artifacts": [
+   {
+    "app": [
+     "Duplicate.app"
+    ]
+   }
+  ]
+ },
+ {
+  "token": "dup-b",
+  "tap": "homebrew/cask",
+  "url": "https://example.com/b.dmg",
+  "version": "3.0",
+  "artifacts": [
+   {
+    "app": [
+     "Duplicate.app"
+    ]
+   }
+  ]
+ },
+ {
+  "token": "malformed",
+  "version": 42,
+  "artifacts": "nope"
+ },
+ {
+  "token": "renamed-target",
+  "tap": "homebrew/cask",
+  "url": "https://example.com/r.dmg",
+  "version": "4.5.6,789",
+  "artifacts": [
+   {
+    "app": [
+     "Source Name.app",
+     {
+      "target": "Nice Name.app"
+     }
+    ]
+   }
+  ]
+ }
+]
